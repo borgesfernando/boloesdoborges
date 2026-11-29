@@ -1,29 +1,29 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-27T21:00:33.794Z",
+  "generatedAt": "2026-11-29T16:55:25.089Z",
   "timezone": "America/Sao_Paulo",
   "projetos": {
     "lf-mensal": {
       "slug": "lf-mensal",
       "nome": "Lotofácil Mensal",
       "tipo": "MENSAL",
-      "estado": "FECHADA",
-      "ativo": false,
-      "fase": "ENCERRADA",
-      "concurso": "3818",
-      "abreEm": "2026-10-30T00:42:08.692Z",
-      "fechaEm": "2026-10-30T15:00:00.000Z",
+      "estado": "ABERTA",
+      "ativo": true,
+      "fase": "INSCRICOES",
+      "concurso": "3842",
+      "abreEm": "2026-11-29T16:55:13.849Z",
+      "fechaEm": "2026-11-29T21:00:00.000Z",
       "timezone": "America/Sao_Paulo",
       "janelaComunidade": {
-        "abreEm": "2026-10-30T00:42:08.692Z",
-        "fechaEm": "2026-10-30T15:00:00.000Z",
+        "abreEm": "2026-11-29T16:55:13.849Z",
+        "fechaEm": "2026-11-29T21:00:00.000Z",
         "timezone": "America/Sao_Paulo"
       },
       "contexto": {
-        "concurso": "3818"
+        "concurso": "3842"
       },
-      "atualizadoEm": "2026-10-30T15:00:30.853Z",
-      "correlationId": "6220c472-9657-4fe5-a6f9-b444b047e522",
+      "atualizadoEm": "2026-11-29T16:55:13.964Z",
+      "correlationId": "878d9c01-bc3c-4b3f-91b6-31bfb01d2b9f",
       "fonteEstado": "Apps_Scripts"
     },
     "quina-mensal": {
