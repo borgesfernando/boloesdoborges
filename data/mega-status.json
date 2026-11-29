@@ -1,12 +1,12 @@
 {
-  "concurso": 3091,
+  "concurso": 3092,
   "acumulado": true,
-  "dataProximoConcurso": "29/11/2026",
-  "valorEstimadoProximoConcurso": 82000000,
-  "minimoMilhoes": 50,
+  "dataProximoConcurso": "01/12/2026",
+  "valorEstimadoProximoConcurso": 88000000.0,
+  "minimoMilhoes": 50.0,
   "ativo": true,
-  "janelaInicio": "2026-11-28T09:47:44.687Z",
-  "janelaFim": "2026-11-28T21:00:00.000Z",
-  "ultimaAtualizacao": "2026-11-28T09:47:44.687Z",
-  "fonte": "https://servicebus3.caixa.gov.br/portaldeloterias/api/megasena"
+  "janelaFim": "2026-11-29T21:00:00.000Z",
+  "fonte": "https://servicebus3.caixa.gov.br/portaldeloterias/api/megasena",
+  "janelaInicio": "2026-11-29T16:52:21.171Z",
+  "ultimaAtualizacao": "2026-11-29T16:52:21.171Z"
 }
