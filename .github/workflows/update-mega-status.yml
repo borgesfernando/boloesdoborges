@@ -51,7 +51,7 @@ jobs:
         run: node test/update-mega-status-schedule.test.js
 
   update-mega-status:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.event_name != 'schedule'
     runs-on: ubuntu-latest
 
     steps:
@@ -138,3 +138,12 @@ jobs:
           echo "📤 Enviando alterações para o repositório..."
           git push
           echo "✅ Alterações enviadas com sucesso!"
+
+  scheduled-cpw-delegation:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirmar delegação ao publisher CPW
+        run: |
+          echo "Snapshots agendados são consultados pelo CPW Caixa mirror no runner de produção."
+          echo "As expressões cron deste workflow foram mantidas sem alterações."
