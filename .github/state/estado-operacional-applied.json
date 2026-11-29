@@ -30,12 +30,12 @@
     },
     "lf-mensal": {
       "correlationId": "878d9c01-bc3c-4b3f-91b6-31bfb01d2b9f",
-      "lastRevision": 6,
+      "lastRevision": 7,
       "lastEventType": "FECHAR",
-      "lastEventKey": "lf-mensal:878d9c01-bc3c-4b3f-91b6-31bfb01d2b9f:FECHAR:6",
+      "lastEventKey": "lf-mensal:878d9c01-bc3c-4b3f-91b6-31bfb01d2b9f:FECHAR:7",
       "identityFingerprint": "e13147af45afd98db7d44c00420f053c223ed520b7894d802c8207e7e4b40ff8",
       "factsFingerprint": "acd8598b38f1875110f8b39226247219f5c498d57f63b24b7a5e93b3c31bb4fe",
-      "payloadFingerprint": "3edaca411b52b35f745feb2b1bfb4034280568f40d1893649367dd918582f1c9"
+      "payloadFingerprint": "2cedde5ea9b783ac23b9ef43ff6547c72ed13ad4d75a388f92daca9938a2e354"
     },
     "ds-mensal": {
       "correlationId": "6df1d628-365b-43d2-914f-92fc93ca9bbe",
