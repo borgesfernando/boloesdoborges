@@ -3,12 +3,12 @@
   "timezone": "America/Sao_Paulo",
   "fonte": "CAIXA",
   "referencia": "https://loterias.caixa.gov.br/",
-  "generatedAt": "2026-09-01T02:34:39.626Z",
-  "verificadoEm": "2026-09-01T02:34:39.626Z",
+  "generatedAt": "2026-12-01T01:28:00.000Z",
+  "verificadoEm": "2026-12-01T01:28:00.000Z",
   "versions": [
     {
       "validFrom": "2026-07-19",
-      "validUntil": null,
+      "validUntil": "2026-10-29",
       "modalidades": {
         "megasena": {
           "sorteios": [
@@ -111,6 +111,112 @@
           ]
         }
       }
+    },
+    {
+      "validFrom": "2026-10-30",
+      "validUntil": null,
+      "modalidades": {
+        "megasena": {
+          "sorteios": [
+            {
+              "weekday": "TUE",
+              "time": "21:00"
+            },
+            {
+              "weekday": "THU",
+              "time": "21:00"
+            },
+            {
+              "weekday": "SUN",
+              "time": "11:00"
+            }
+          ]
+        },
+        "maismilionaria": {
+          "sorteios": [
+            {
+              "weekday": "WED",
+              "time": "21:00"
+            },
+            {
+              "weekday": "FRI",
+              "time": "21:00"
+            }
+          ]
+        },
+        "lotofacil": {
+          "sorteios": [
+            {
+              "weekday": "MON",
+              "time": "21:00"
+            },
+            {
+              "weekday": "TUE",
+              "time": "21:00"
+            },
+            {
+              "weekday": "WED",
+              "time": "21:00"
+            },
+            {
+              "weekday": "THU",
+              "time": "21:00"
+            },
+            {
+              "weekday": "FRI",
+              "time": "21:00"
+            },
+            {
+              "weekday": "SUN",
+              "time": "11:00"
+            }
+          ]
+        },
+        "quina": {
+          "sorteios": [
+            {
+              "weekday": "MON",
+              "time": "21:00"
+            },
+            {
+              "weekday": "TUE",
+              "time": "21:00"
+            },
+            {
+              "weekday": "WED",
+              "time": "21:00"
+            },
+            {
+              "weekday": "THU",
+              "time": "21:00"
+            },
+            {
+              "weekday": "FRI",
+              "time": "21:00"
+            },
+            {
+              "weekday": "SUN",
+              "time": "11:00"
+            }
+          ]
+        },
+        "duplasena": {
+          "sorteios": [
+            {
+              "weekday": "MON",
+              "time": "21:00"
+            },
+            {
+              "weekday": "WED",
+              "time": "21:00"
+            },
+            {
+              "weekday": "FRI",
+              "time": "21:00"
+            }
+          ]
+        }
+      }
     }
   ],
   "exceptions": [
@@ -118,15 +224,15 @@
       "id": "lf-independencia-2026",
       "modalidade": "lotofacil",
       "dataSorteio": "15/09/2026",
-      "horario": "20:00",
-      "motivo": "Sorteio especial Lotofácil da Independência; horário oficial 20h."
+      "horario": "21:00",
+      "motivo": "Sorteio especial Lotofácil da Independência; horário oficial atualizado para 21h."
     },
     {
       "id": "qsj-2026",
       "modalidade": "quina",
       "dataSorteio": "28/06/2026",
-      "horario": "20:00",
-      "motivo": "Sorteio especial Quina de São João; horário oficial 20h."
+      "horario": "14:00",
+      "motivo": "Sorteio especial Quina de São João; horário oficial 14h."
     },
     {
       "id": "ds-pascoa-2026",
@@ -138,9 +244,9 @@
     {
       "id": "mega-da-virada-2026",
       "modalidade": "megasena",
-      "dataSorteio": "31/12/2026",
-      "horario": "20:00",
-      "motivo": "Sorteio especial Mega da Virada; horário oficial 20h."
+      "dataSorteio": "01/01/2027",
+      "horario": "11:00",
+      "motivo": "Sorteio especial Mega da Virada 2026; previsto pela CAIXA para 01/01/2027 às 11h."
     }
   ]
 }
