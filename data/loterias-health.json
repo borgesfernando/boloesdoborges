@@ -31,11 +31,11 @@
       "sorteioEsperadoEm": "2026-12-03T00:00:00.000Z"
     },
     "quina": {
-      "dataApuracao": "01/12/2026",
-      "concurso": 7175,
-      "dataProximoConcurso": "02/12/2026",
+      "dataApuracao": "02/12/2026",
+      "concurso": 7176,
+      "dataProximoConcurso": "03/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "02/12/2026",
       "sorteioEsperadoEm": "2026-12-03T00:00:00.000Z"
     },
@@ -49,5 +49,5 @@
       "sorteioEsperadoEm": "2026-12-03T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-03T00:00:24.956Z"
+  "atualizadoEm": "2026-12-03T00:40:15.101Z"
 }
