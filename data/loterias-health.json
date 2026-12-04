@@ -4,11 +4,11 @@
   "fonte": "CAIXA",
   "modalidades": {
     "megasena": {
-      "dataApuracao": "01/12/2026",
-      "concurso": 3093,
-      "dataProximoConcurso": "03/12/2026",
+      "dataApuracao": "03/12/2026",
+      "concurso": 3094,
+      "dataProximoConcurso": "06/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "03/12/2026",
       "sorteioEsperadoEm": "2026-12-04T00:00:00.000Z"
     },
@@ -22,11 +22,11 @@
       "sorteioEsperadoEm": "2026-12-03T00:00:00.000Z"
     },
     "lotofacil": {
-      "dataApuracao": "02/12/2026",
-      "concurso": 3844,
-      "dataProximoConcurso": "03/12/2026",
+      "dataApuracao": "03/12/2026",
+      "concurso": 3845,
+      "dataProximoConcurso": "04/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "03/12/2026",
       "sorteioEsperadoEm": "2026-12-04T00:00:00.000Z"
     },
@@ -49,5 +49,5 @@
       "sorteioEsperadoEm": "2026-12-03T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-04T00:00:19.139Z"
+  "atualizadoEm": "2026-12-04T00:30:16.807Z"
 }
