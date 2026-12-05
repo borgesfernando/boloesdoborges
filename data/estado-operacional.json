@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T21:00:30.043Z",
+  "generatedAt": "2026-12-05T01:03:04.800Z",
   "timezone": "America/Sao_Paulo",
   "projetos": {
     "lf-mensal": {
@@ -51,23 +51,23 @@
       "slug": "ds-mensal",
       "nome": "Dupla Sena Mensal",
       "tipo": "MENSAL",
-      "estado": "FECHADA",
-      "ativo": false,
-      "fase": "ENCERRADA",
-      "concurso": "3029",
-      "abreEm": "2026-11-05T01:01:01.886Z",
-      "fechaEm": "2026-11-05T15:00:00.000Z",
+      "estado": "ABERTA",
+      "ativo": true,
+      "fase": "INSCRICOES",
+      "concurso": "3041",
+      "abreEm": "2026-12-05T01:02:53.248Z",
+      "fechaEm": "2026-12-05T15:00:00.000Z",
       "timezone": "America/Sao_Paulo",
       "janelaComunidade": {
-        "abreEm": "2026-11-05T01:01:01.886Z",
-        "fechaEm": "2026-11-05T15:00:00.000Z",
+        "abreEm": "2026-12-05T01:02:53.248Z",
+        "fechaEm": "2026-12-05T15:00:00.000Z",
         "timezone": "America/Sao_Paulo"
       },
       "contexto": {
-        "concurso": "3029"
+        "concurso": "3041"
       },
-      "atualizadoEm": "2026-11-05T15:00:51.576Z",
-      "correlationId": "6df1d628-365b-43d2-914f-92fc93ca9bbe",
+      "atualizadoEm": "2026-12-05T01:02:53.641Z",
+      "correlationId": "8c493f1d-3d8e-4f27-a72d-d06e862a7e0f",
       "fonteEstado": "Apps_Scripts"
     },
     "lf-independencia": {
