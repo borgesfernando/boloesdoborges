@@ -40,14 +40,14 @@
       "sorteioEsperadoEm": "2026-12-05T00:00:00.000Z"
     },
     "duplasena": {
-      "dataApuracao": "02/12/2026",
-      "concurso": 3039,
-      "dataProximoConcurso": "04/12/2026",
+      "dataApuracao": "04/12/2026",
+      "concurso": 3040,
+      "dataProximoConcurso": "07/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "04/12/2026",
       "sorteioEsperadoEm": "2026-12-05T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-05T00:40:13.697Z"
+  "atualizadoEm": "2026-12-05T00:55:13.862Z"
 }
