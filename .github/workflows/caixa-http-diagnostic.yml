@@ -1,0 +1,33 @@
+name: Caixa HTTP connectivity diagnostic
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/caixa-http-diagnostic.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare official endpoint responses
+        shell: bash
+        run: |
+          set -u
+          base='https://servicebus3.caixa.gov.br/portaldeloterias/api/quina'
+          echo "UTC: $(date -u +%FT%TZ)"
+          curl -sS --max-time 10 https://ipinfo.io/json || true
+          echo
+          probe() {
+            local label="$1"; shift
+            echo "=== $label ==="
+            curl -sS --max-time 15 --dump-header /tmp/caixa-h --output /tmp/caixa-b --write-out 'HTTP=%{http_code} time=%{time_total} remote=%{remote_ip}\n' "$@" || true
+            grep -Ei '^(HTTP/|content-type:|server:|via:|date:)' /tmp/caixa-h || true
+            python3 -c 'import json; d=json.load(open("/tmp/caixa-b")); print({k:d.get(k) for k in ("numero","dataApuracao","dataProximoConcurso")})' 2>/dev/null || head -c 300 /tmp/caixa-b
+            echo
+          }
+          probe bare "$base"
+          probe json -H 'Accept: application/json' "$base"
+          probe query "$base?timestamp=$(date +%s)000&nocache=true"
+          probe production -H 'Accept: application/json' -H 'User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36' -H 'Referer: https://loterias.caixa.gov.br/' "$base"
+          probe contest "$base/7173"
