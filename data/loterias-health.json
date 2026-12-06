@@ -17,7 +17,7 @@
       "concurso": 413,
       "dataProximoConcurso": "09/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "DESATUALIZADO",
       "esperadoDataApuracao": "06/12/2026",
       "sorteioEsperadoEm": "2026-12-06T14:00:00.000Z"
     },
@@ -49,5 +49,5 @@
       "sorteioEsperadoEm": "2026-12-05T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-06T14:45:11.526Z"
+  "atualizadoEm": "2026-12-06T16:30:12.534Z"
 }
