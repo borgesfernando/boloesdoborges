@@ -3,11 +3,11 @@
   "timezone": "America/Sao_Paulo",
   "fonte": "CAIXA",
   "referencia": "https://loterias.caixa.gov.br/",
-  "generatedAt": "2026-12-01T22:20:06.794Z",
-  "verificadoEm": "2026-12-01T22:20:06.794Z",
+  "generatedAt": "2026-12-07T22:11:56.056Z",
+  "verificadoEm": "2026-12-07T22:11:56.056Z",
   "versions": [
     {
-      "validFrom": "2026-07-19",
+      "validFrom": "2026-10-30",
       "validUntil": null,
       "modalidades": {
         "megasena": {
@@ -33,8 +33,8 @@
               "time": "21:00"
             },
             {
-              "weekday": "SUN",
-              "time": "11:00"
+              "weekday": "FRI",
+              "time": "21:00"
             }
           ]
         },
