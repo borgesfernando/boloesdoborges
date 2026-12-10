@@ -1,5 +1,5 @@
 //========== Calendário oficial de sorteios CAIXA
-// Fonte canônica do dia e horário oficial de sorteio por modalidade.
+// Recorte vigente da fonte canônica (Apps_Scripts) para as cinco modalidades do espelho.
 // Complementa verifDataApuracao.js, que continua responsável pelos horários
 // técnicos de apuração (12:20/21:20) e lembrete (10:30/19:00). Este módulo
 // NÃO duplica parseDataBrParaDate nem formatarDateParaString; reutiliza os
@@ -10,11 +10,11 @@ var CALENDARIO_CAIXA_ = {
   timezone: 'America/Sao_Paulo',
   versoes: [
     {
-      validFrom: '2026-07-19',
+      validFrom: '2026-10-30',
       validUntil: null,
       modalidades: {
         megasena: { domingo: '11:00', terca: '21:00', quinta: '21:00' },
-        maismilionaria: { domingo: '11:00', quarta: '21:00' },
+        maismilionaria: { quarta: '21:00', sexta: '21:00' },
         lotofacil: { domingo: '11:00', segunda: '21:00', terca: '21:00', quarta: '21:00', quinta: '21:00', sexta: '21:00' },
         quina: { domingo: '11:00', segunda: '21:00', terca: '21:00', quarta: '21:00', quinta: '21:00', sexta: '21:00' },
         duplasena: { segunda: '21:00', quarta: '21:00', sexta: '21:00' }

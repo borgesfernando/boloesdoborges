@@ -202,10 +202,17 @@ assert.ok(
 // Drift: divergência entre o arquivo commitado e a fonte canônica é detectada.
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'calendario-caixa-test-'));
 const arquivoTmp = path.join(tmp, 'calendario-caixa.json');
-fs.writeFileSync(arquivoTmp, JSON.stringify(doc, null, 2) + '\n', 'utf8');
+const derivado = gerador.gerarConteudoPublico(AGORA);
+assert.strictEqual(derivado.versions.length, 1, 'publica uma única versão vigente');
+assert.strictEqual(derivado.versions[0].validFrom, '2026-10-30');
+assert.deepStrictEqual(
+  [...derivado.versions[0].modalidades.maismilionaria.sorteios],
+  [{ weekday: 'WED', time: '21:00' }, { weekday: 'FRI', time: '21:00' }]
+);
+fs.writeFileSync(arquivoTmp, JSON.stringify(derivado, null, 2) + '\n', 'utf8');
 assert.doesNotThrow(() => validador.validarArquivo(arquivoTmp), 'arquivo derivado da fonte passa sem drift');
 
-const docDrifted = montarDocBase();
+const docDrifted = JSON.parse(JSON.stringify(derivado));
 docDrifted.versions[0].modalidades.megasena.sorteios[0].time = '20:00';
 fs.writeFileSync(arquivoTmp, JSON.stringify(docDrifted, null, 2) + '\n', 'utf8');
 assert.throws(
