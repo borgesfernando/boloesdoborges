@@ -1,39 +1,39 @@
 {
   "acumulado": true,
-  "dataApuracao": "07/12/2026",
-  "dataProximoConcurso": "09/12/2026",
+  "dataApuracao": "09/12/2026",
+  "dataProximoConcurso": "11/12/2026",
   "dezenasSorteadasOrdemSorteio": [
-    "24",
-    "42",
-    "02",
-    "05",
-    "36",
-    "29",
-    "16",
-    "41",
-    "28",
+    "03",
+    "04",
+    "21",
+    "10",
+    "48",
+    "45",
+    "06",
+    "27",
+    "12",
     "43",
-    "50",
-    "08"
+    "02",
+    "35"
   ],
   "exibirDetalhamentoPorCidade": false,
   "id": null,
   "indicadorConcursoEspecial": 1,
   "listaDezenas": [
-    "02",
-    "05",
-    "24",
-    "29",
-    "36",
-    "42"
+    "03",
+    "04",
+    "10",
+    "21",
+    "45",
+    "48"
   ],
   "listaDezenasSegundoSorteio": [
-    "08",
-    "16",
-    "28",
-    "41",
-    "43",
-    "50"
+    "02",
+    "06",
+    "12",
+    "27",
+    "35",
+    "43"
   ],
   "listaMunicipioUFGanhadores": [],
   "listaRateioPremio": [
@@ -46,20 +46,20 @@
     {
       "descricaoFaixa": "5 acertos",
       "faixa": 2,
-      "numeroDeGanhadores": 49,
-      "valorPremio": 3850.66
+      "numeroDeGanhadores": 25,
+      "valorPremio": 7035.84
     },
     {
       "descricaoFaixa": "4 acertos",
       "faixa": 3,
-      "numeroDeGanhadores": 2091,
-      "valorPremio": 103.12
+      "numeroDeGanhadores": 1712,
+      "valorPremio": 117.42
     },
     {
       "descricaoFaixa": "3 acertos",
       "faixa": 4,
-      "numeroDeGanhadores": 36806,
-      "valorPremio": 2.92
+      "numeroDeGanhadores": 31933,
+      "valorPremio": 3.14
     },
     {
       "descricaoFaixa": "6 acertos",
@@ -70,30 +70,30 @@
     {
       "descricaoFaixa": "5 acertos",
       "faixa": 6,
-      "numeroDeGanhadores": 28,
-      "valorPremio": 6064.79
+      "numeroDeGanhadores": 40,
+      "valorPremio": 3957.66
     },
     {
       "descricaoFaixa": "4 acertos",
       "faixa": 7,
-      "numeroDeGanhadores": 1452,
-      "valorPremio": 148.51
+      "numeroDeGanhadores": 1850,
+      "valorPremio": 108.66
     },
     {
       "descricaoFaixa": "3 acertos",
       "faixa": 8,
-      "numeroDeGanhadores": 32130,
-      "valorPremio": 3.35
+      "numeroDeGanhadores": 31591,
+      "valorPremio": 3.18
     }
   ],
   "listaResultadoEquipeEsportiva": null,
   "localSorteio": "ESPAÇO DA SORTE",
   "nomeMunicipioUFSorteio": "SÃO PAULO, SP",
   "nomeTimeCoracaoMesSorte": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-  "numero": 3041,
-  "numeroConcursoAnterior": 3040,
+  "numero": 3042,
+  "numeroConcursoAnterior": 3041,
   "numeroConcursoFinal_0_5": 0,
-  "numeroConcursoProximo": 3042,
+  "numeroConcursoProximo": 3043,
   "numeroJogo": 18,
   "observacao": "",
   "premiacaoContingencia": null,
@@ -101,11 +101,11 @@
   "tipoPublicacao": 3,
   "tituloConcursoEspecial": null,
   "ultimoConcurso": true,
-  "valorArrecadado": 6155430.0,
+  "valorArrecadado": 5738301.0,
   "valorAcumuladoConcurso_0_5": 0.0,
-  "valorAcumuladoConcursoEspecial": 11653937.71,
-  "valorAcumuladoProximoConcurso": 18527719.52,
-  "valorEstimadoProximoConcurso": 19500000.0,
+  "valorAcumuladoConcursoEspecial": 11935371.54,
+  "valorAcumuladoProximoConcurso": 19248893.7,
+  "valorEstimadoProximoConcurso": 19800000.0,
   "valorSaldoReservaGarantidora": 0.0,
   "valorTotalPremioFaixaUm": 0.0
 }
