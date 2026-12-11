@@ -5,8 +5,8 @@
   "valorEstimadoProximoConcurso": 12000000.0,
   "minimoMilhoes": 50.0,
   "ativo": false,
-  "janelaFim": "2026-12-10T21:00:00.000Z",
+  "janelaFim": "2026-12-11T21:00:00.000Z",
   "fonte": "https://servicebus3.caixa.gov.br/portaldeloterias/api/megasena",
-  "janelaInicio": "2026-12-11T00:30:15.924Z",
-  "ultimaAtualizacao": "2026-12-11T00:30:15.924Z"
+  "janelaInicio": "2026-12-11T09:00:20.327Z",
+  "ultimaAtualizacao": "2026-12-11T09:00:20.327Z"
 }
