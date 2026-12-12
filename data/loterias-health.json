@@ -17,37 +17,37 @@
       "concurso": 414,
       "dataProximoConcurso": "11/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "ATUAL",
-      "esperadoDataApuracao": "09/12/2026",
-      "sorteioEsperadoEm": "2026-12-10T00:00:00.000Z"
+      "freshness": "AGUARDANDO_APURACAO",
+      "esperadoDataApuracao": "11/12/2026",
+      "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     },
     "lotofacil": {
       "dataApuracao": "10/12/2026",
       "concurso": 3851,
       "dataProximoConcurso": "11/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "ATUAL",
-      "esperadoDataApuracao": "10/12/2026",
-      "sorteioEsperadoEm": "2026-12-11T00:00:00.000Z"
+      "freshness": "AGUARDANDO_APURACAO",
+      "esperadoDataApuracao": "11/12/2026",
+      "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     },
     "quina": {
       "dataApuracao": "10/12/2026",
       "concurso": 7183,
       "dataProximoConcurso": "11/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "ATUAL",
-      "esperadoDataApuracao": "10/12/2026",
-      "sorteioEsperadoEm": "2026-12-11T00:00:00.000Z"
+      "freshness": "AGUARDANDO_APURACAO",
+      "esperadoDataApuracao": "11/12/2026",
+      "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     },
     "duplasena": {
       "dataApuracao": "09/12/2026",
       "concurso": 3042,
       "dataProximoConcurso": "11/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "ATUAL",
-      "esperadoDataApuracao": "09/12/2026",
-      "sorteioEsperadoEm": "2026-12-10T00:00:00.000Z"
+      "freshness": "AGUARDANDO_APURACAO",
+      "esperadoDataApuracao": "11/12/2026",
+      "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-11T00:30:15.924Z"
+  "atualizadoEm": "2026-12-12T00:00:17.437Z"
 }
