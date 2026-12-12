@@ -1,75 +1,116 @@
 {
-  "acumulado": true,
-  "dataApuracao": "10/12/2026",
-  "dataProximoConcurso": "11/12/2026",
+  "acumulado": false,
+  "dataApuracao": "11/12/2026",
+  "dataProximoConcurso": "13/12/2026",
   "dezenasSorteadasOrdemSorteio": [
-    "11",
-    "21",
-    "22",
-    "05",
-    "18",
-    "24",
-    "08",
-    "16",
     "10",
-    "20",
-    "14",
+    "17",
+    "06",
     "23",
     "19",
+    "08",
+    "09",
+    "11",
+    "22",
+    "14",
+    "16",
+    "05",
     "13",
-    "01"
+    "18",
+    "15"
   ],
   "exibirDetalhamentoPorCidade": false,
   "id": null,
   "indicadorConcursoEspecial": 1,
   "listaDezenas": [
-    "01",
     "05",
+    "06",
     "08",
+    "09",
     "10",
     "11",
     "13",
     "14",
+    "15",
     "16",
+    "17",
     "18",
     "19",
-    "20",
-    "21",
     "22",
-    "23",
-    "24"
+    "23"
   ],
   "listaDezenasSegundoSorteio": null,
-  "listaMunicipioUFGanhadores": [],
+  "listaMunicipioUFGanhadores": [
+    {
+      "ganhadores": 1,
+      "municipio": "CANAL ELETRONICO",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "--"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "JACOBINA",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "BA"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "BELO HORIZONTE",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "MG"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "DIAMANTINA",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "MG"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "INDAIATUBA",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "SP"
+    }
+  ],
   "listaRateioPremio": [
     {
       "descricaoFaixa": "15 acertos",
       "faixa": 1,
-      "numeroDeGanhadores": 0,
-      "valorPremio": 0.0
+      "numeroDeGanhadores": 5,
+      "valorPremio": 868356.03
     },
     {
       "descricaoFaixa": "14 acertos",
       "faixa": 2,
-      "numeroDeGanhadores": 164,
-      "valorPremio": 1945.18
+      "numeroDeGanhadores": 350,
+      "valorPremio": 2413.73
     },
     {
       "descricaoFaixa": "13 acertos",
       "faixa": 3,
-      "numeroDeGanhadores": 7439,
+      "numeroDeGanhadores": 12216,
       "valorPremio": 35.0
     },
     {
       "descricaoFaixa": "12 acertos",
       "faixa": 4,
-      "numeroDeGanhadores": 94970,
+      "numeroDeGanhadores": 154934,
       "valorPremio": 14.0
     },
     {
       "descricaoFaixa": "11 acertos",
       "faixa": 5,
-      "numeroDeGanhadores": 511151,
+      "numeroDeGanhadores": 833873,
       "valorPremio": 7.0
     }
   ],
@@ -77,10 +118,10 @@
   "localSorteio": "ESPAÇO DA SORTE",
   "nomeMunicipioUFSorteio": "SÃO PAULO, SP",
   "nomeTimeCoracaoMesSorte": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-  "numero": 3851,
-  "numeroConcursoAnterior": 3850,
+  "numero": 3852,
+  "numeroConcursoAnterior": 3851,
   "numeroConcursoFinal_0_5": 3860,
-  "numeroConcursoProximo": 3852,
+  "numeroConcursoProximo": 3853,
   "numeroJogo": 8,
   "observacao": "",
   "premiacaoContingencia": null,
@@ -88,11 +129,11 @@
   "tipoPublicacao": 3,
   "tituloConcursoEspecial": null,
   "ultimoConcurso": true,
-  "valorArrecadado": 19807245.5,
-  "valorAcumuladoConcurso_0_5": 245391.36,
-  "valorAcumuladoConcursoEspecial": 33203177.05,
-  "valorAcumuladoProximoConcurso": 1521426.41,
-  "valorEstimadoProximoConcurso": 5000000.0,
+  "valorArrecadado": 34099698.5,
+  "valorAcumuladoConcurso_0_5": 700287.12,
+  "valorAcumuladoConcursoEspecial": 33885520.71,
+  "valorAcumuladoProximoConcurso": 0.0,
+  "valorEstimadoProximoConcurso": 2000000.0,
   "valorSaldoReservaGarantidora": 0.0,
   "valorTotalPremioFaixaUm": 0.0
 }
