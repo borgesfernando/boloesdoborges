@@ -13,11 +13,11 @@
       "sorteioEsperadoEm": "2026-12-11T00:00:00.000Z"
     },
     "maismilionaria": {
-      "dataApuracao": "09/12/2026",
-      "concurso": 414,
-      "dataProximoConcurso": "11/12/2026",
+      "dataApuracao": "11/12/2026",
+      "concurso": 415,
+      "dataProximoConcurso": "16/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "11/12/2026",
       "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     },
@@ -31,11 +31,11 @@
       "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     },
     "quina": {
-      "dataApuracao": "10/12/2026",
-      "concurso": 7183,
-      "dataProximoConcurso": "11/12/2026",
+      "dataApuracao": "11/12/2026",
+      "concurso": 7184,
+      "dataProximoConcurso": "13/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "11/12/2026",
       "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     },
@@ -49,5 +49,5 @@
       "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-12T00:40:13.465Z"
+  "atualizadoEm": "2026-12-12T00:50:13.711Z"
 }
