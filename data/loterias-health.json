@@ -4,11 +4,11 @@
   "fonte": "CAIXA",
   "modalidades": {
     "megasena": {
-      "dataApuracao": "10/12/2026",
-      "concurso": 3097,
-      "dataProximoConcurso": "13/12/2026",
+      "dataApuracao": "13/12/2026",
+      "concurso": 3098,
+      "dataProximoConcurso": "15/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "13/12/2026",
       "sorteioEsperadoEm": "2026-12-13T14:00:00.000Z"
     },
@@ -22,20 +22,20 @@
       "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     },
     "lotofacil": {
-      "dataApuracao": "11/12/2026",
-      "concurso": 3852,
-      "dataProximoConcurso": "13/12/2026",
+      "dataApuracao": "13/12/2026",
+      "concurso": 3853,
+      "dataProximoConcurso": "14/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "13/12/2026",
       "sorteioEsperadoEm": "2026-12-13T14:00:00.000Z"
     },
     "quina": {
-      "dataApuracao": "11/12/2026",
-      "concurso": 7184,
-      "dataProximoConcurso": "13/12/2026",
+      "dataApuracao": "13/12/2026",
+      "concurso": 7185,
+      "dataProximoConcurso": "14/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "13/12/2026",
       "sorteioEsperadoEm": "2026-12-13T14:00:00.000Z"
     },
@@ -49,5 +49,5 @@
       "sorteioEsperadoEm": "2026-12-12T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-13T14:00:15.223Z"
+  "atualizadoEm": "2026-12-13T14:35:13.406Z"
 }
