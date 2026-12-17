@@ -1,53 +1,53 @@
 {
   "acumulado": false,
-  "dataApuracao": "15/12/2026",
-  "dataProximoConcurso": "16/12/2026",
+  "dataApuracao": "16/12/2026",
+  "dataProximoConcurso": "17/12/2026",
   "dezenasSorteadasOrdemSorteio": [
-    "12",
-    "10",
-    "16",
-    "15",
-    "21",
-    "20",
+    "03",
+    "02",
+    "22",
+    "07",
     "25",
     "08",
-    "22",
-    "14",
-    "19",
-    "18",
-    "23",
     "05",
-    "02"
+    "11",
+    "19",
+    "10",
+    "24",
+    "20",
+    "15",
+    "04",
+    "01"
   ],
   "exibirDetalhamentoPorCidade": false,
   "id": null,
   "indicadorConcursoEspecial": 1,
   "listaDezenas": [
+    "01",
     "02",
+    "03",
+    "04",
     "05",
+    "07",
     "08",
     "10",
-    "12",
-    "14",
+    "11",
     "15",
-    "16",
-    "18",
     "19",
     "20",
-    "21",
     "22",
-    "23",
+    "24",
     "25"
   ],
   "listaDezenasSegundoSorteio": null,
   "listaMunicipioUFGanhadores": [
     {
       "ganhadores": 1,
-      "municipio": "ALAGOINHAS",
+      "municipio": "CANAL ELETRONICO",
       "nomeFatansiaUL": "",
       "posicao": 1,
       "serie": "",
-      "uf": "BA"
+      "uf": "--"
     }
   ],
   "listaRateioPremio": [
@@ -55,30 +55,30 @@
       "descricaoFaixa": "15 acertos",
       "faixa": 1,
       "numeroDeGanhadores": 1,
-      "valorPremio": 1190915.97
+      "valorPremio": 1129472.82
     },
     {
       "descricaoFaixa": "14 acertos",
       "faixa": 2,
-      "numeroDeGanhadores": 314,
-      "valorPremio": 1136.07
+      "numeroDeGanhadores": 241,
+      "valorPremio": 1403.82
     },
     {
       "descricaoFaixa": "13 acertos",
       "faixa": 3,
-      "numeroDeGanhadores": 11284,
+      "numeroDeGanhadores": 9012,
       "valorPremio": 35.0
     },
     {
       "descricaoFaixa": "12 acertos",
       "faixa": 4,
-      "numeroDeGanhadores": 104314,
+      "numeroDeGanhadores": 104553,
       "valorPremio": 14.0
     },
     {
       "descricaoFaixa": "11 acertos",
       "faixa": 5,
-      "numeroDeGanhadores": 511642,
+      "numeroDeGanhadores": 522463,
       "valorPremio": 7.0
     }
   ],
@@ -86,10 +86,10 @@
   "localSorteio": "ESPAÇO DA SORTE",
   "nomeMunicipioUFSorteio": "SÃO PAULO, SP",
   "nomeTimeCoracaoMesSorte": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-  "numero": 3855,
-  "numeroConcursoAnterior": 3854,
+  "numero": 3856,
+  "numeroConcursoAnterior": 3855,
   "numeroConcursoFinal_0_5": 3860,
-  "numeroConcursoProximo": 3856,
+  "numeroConcursoProximo": 3857,
   "numeroJogo": 8,
   "observacao": "",
   "premiacaoContingencia": null,
@@ -97,9 +97,9 @@
   "tipoPublicacao": 3,
   "tituloConcursoEspecial": null,
   "ultimoConcurso": true,
-  "valorArrecadado": 19627821.5,
-  "valorAcumuladoConcurso_0_5": 1356566.81,
-  "valorAcumuladoConcursoEspecial": 34869940.26,
+  "valorArrecadado": 19287128.0,
+  "valorAcumuladoConcurso_0_5": 1538739.84,
+  "valorAcumuladoConcursoEspecial": 35143199.82,
   "valorAcumuladoProximoConcurso": 0.0,
   "valorEstimadoProximoConcurso": 2000000.0,
   "valorSaldoReservaGarantidora": 0.0,
