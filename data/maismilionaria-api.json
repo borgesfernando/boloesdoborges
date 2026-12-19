@@ -1,31 +1,31 @@
 {
   "trevosSorteados": [
     "1",
-    "4"
+    "6"
   ],
   "acumulado": true,
-  "dataApuracao": "16/12/2026",
-  "dataProximoConcurso": "18/12/2026",
+  "dataApuracao": "18/12/2026",
+  "dataProximoConcurso": "23/12/2026",
   "dezenasSorteadasOrdemSorteio": [
+    "33",
+    "19",
     "32",
-    "12",
-    "36",
-    "35",
-    "05",
-    "26",
+    "49",
+    "39",
+    "02",
     "01",
-    "04"
+    "06"
   ],
   "exibirDetalhamentoPorCidade": false,
   "id": null,
   "indicadorConcursoEspecial": 1,
   "listaDezenas": [
-    "05",
-    "12",
-    "26",
+    "02",
+    "19",
     "32",
-    "35",
-    "36"
+    "33",
+    "39",
+    "49"
   ],
   "listaDezenasSegundoSorteio": null,
   "listaMunicipioUFGanhadores": [],
@@ -45,49 +45,49 @@
     {
       "descricaoFaixa": "5 acertos + 2 trevos",
       "faixa": 3,
-      "numeroDeGanhadores": 5,
-      "valorPremio": 88370.38
+      "numeroDeGanhadores": 8,
+      "valorPremio": 42317.02
     },
     {
       "descricaoFaixa": "5 acertos + 1 ou nenhum trevo",
       "faixa": 4,
-      "numeroDeGanhadores": 44,
-      "valorPremio": 4463.15
+      "numeroDeGanhadores": 14,
+      "valorPremio": 10747.18
     },
     {
       "descricaoFaixa": "4 acertos + 2 trevos",
       "faixa": 5,
-      "numeroDeGanhadores": 78,
-      "valorPremio": 1888.25
+      "numeroDeGanhadores": 197,
+      "valorPremio": 818.31
     },
     {
       "descricaoFaixa": "4 acertos + 1 ou nenhum trevo",
       "faixa": 6,
-      "numeroDeGanhadores": 1378,
-      "valorPremio": 152.68
+      "numeroDeGanhadores": 1470,
+      "valorPremio": 109.66
     },
     {
       "descricaoFaixa": "3 acertos + 2 trevos",
       "faixa": 7,
-      "numeroDeGanhadores": 1839,
+      "numeroDeGanhadores": 2163,
       "valorPremio": 50.0
     },
     {
       "descricaoFaixa": "3 acertos + 1 trevo",
       "faixa": 8,
-      "numeroDeGanhadores": 15585,
+      "numeroDeGanhadores": 13300,
       "valorPremio": 24.0
     },
     {
       "descricaoFaixa": "2 acertos + 2 trevos",
       "faixa": 9,
-      "numeroDeGanhadores": 14428,
+      "numeroDeGanhadores": 13710,
       "valorPremio": 12.0
     },
     {
       "descricaoFaixa": "2 acertos + 1 trevo",
       "faixa": 10,
-      "numeroDeGanhadores": 125984,
+      "numeroDeGanhadores": 102758,
       "valorPremio": 6.0
     }
   ],
@@ -95,10 +95,10 @@
   "localSorteio": "Espaço da Sorte",
   "nomeMunicipioUFSorteio": "SAO PAULO, SP",
   "nomeTimeCoracaoMesSorte": null,
-  "numero": 416,
-  "numeroConcursoAnterior": 415,
+  "numero": 417,
+  "numeroConcursoAnterior": 416,
   "numeroConcursoFinal_0_5": 0,
-  "numeroConcursoProximo": 417,
+  "numeroConcursoProximo": 418,
   "numeroJogo": 9,
   "observacao": "",
   "premiacaoContingencia": null,
@@ -106,11 +106,11 @@
   "tipoPublicacao": 3,
   "tituloConcursoEspecial": null,
   "ultimoConcurso": true,
-  "valorArrecadado": 11783010.0,
+  "valorArrecadado": 9837390.0,
   "valorAcumuladoConcurso_0_5": 0.0,
   "valorAcumuladoConcursoEspecial": 0.0,
-  "valorAcumuladoProximoConcurso": 125416665.74,
-  "valorEstimadoProximoConcurso": 127000000.0,
-  "valorSaldoReservaGarantidora": 8173206.31,
-  "valorTotalPremioFaixaUm": 1521943.92
+  "valorAcumuladoProximoConcurso": 126582740.51,
+  "valorEstimadoProximoConcurso": 129000000.0,
+  "valorSaldoReservaGarantidora": 8316714.15,
+  "valorTotalPremioFaixaUm": 1166074.77
 }
