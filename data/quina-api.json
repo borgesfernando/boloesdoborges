@@ -1,23 +1,23 @@
 {
   "acumulado": true,
-  "dataApuracao": "18/12/2026",
-  "dataProximoConcurso": "19/12/2026",
+  "dataApuracao": "19/12/2026",
+  "dataProximoConcurso": "21/12/2026",
   "dezenasSorteadasOrdemSorteio": [
-    "60",
+    "04",
     "24",
-    "65",
-    "38",
-    "67"
+    "45",
+    "66",
+    "54"
   ],
   "exibirDetalhamentoPorCidade": false,
   "id": null,
   "indicadorConcursoEspecial": 1,
   "listaDezenas": [
+    "04",
     "24",
-    "38",
-    "60",
-    "65",
-    "67"
+    "45",
+    "54",
+    "66"
   ],
   "listaDezenasSegundoSorteio": null,
   "listaMunicipioUFGanhadores": [],
@@ -31,30 +31,30 @@
     {
       "descricaoFaixa": "4 acertos",
       "faixa": 2,
-      "numeroDeGanhadores": 21,
-      "valorPremio": 11782.01
+      "numeroDeGanhadores": 44,
+      "valorPremio": 7457.41
     },
     {
       "descricaoFaixa": "3 acertos",
       "faixa": 3,
-      "numeroDeGanhadores": 1621,
-      "valorPremio": 145.36
+      "numeroDeGanhadores": 3270,
+      "valorPremio": 95.56
     },
     {
       "descricaoFaixa": "2 acertos",
       "faixa": 4,
-      "numeroDeGanhadores": 42404,
-      "valorPremio": 5.55
+      "numeroDeGanhadores": 76388,
+      "valorPremio": 4.09
     }
   ],
   "listaResultadoEquipeEsportiva": null,
   "localSorteio": "ESPAÇO DA SORTE",
   "nomeMunicipioUFSorteio": "SÃO PAULO, SP",
   "nomeTimeCoracaoMesSorte": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-  "numero": 7190,
-  "numeroConcursoAnterior": 7189,
+  "numero": 7191,
+  "numeroConcursoAnterior": 7190,
   "numeroConcursoFinal_0_5": 7195,
-  "numeroConcursoProximo": 7191,
+  "numeroConcursoProximo": 7192,
   "numeroJogo": 3,
   "observacao": "",
   "premiacaoContingencia": null,
@@ -62,11 +62,11 @@
   "tipoPublicacao": 3,
   "tituloConcursoEspecial": null,
   "ultimoConcurso": true,
-  "valorArrecadado": 5653554.0,
-  "valorAcumuladoConcurso_0_5": 2929424.64,
-  "valorAcumuladoConcursoEspecial": 6758420.88,
-  "valorAcumuladoProximoConcurso": 577318.32,
-  "valorEstimadoProximoConcurso": 1200000.0,
+  "valorArrecadado": 7497627.0,
+  "valorAcumuladoConcurso_0_5": 3257550.78,
+  "valorAcumuladoConcursoEspecial": 7086547.05,
+  "valorAcumuladoProximoConcurso": 1342945.99,
+  "valorEstimadoProximoConcurso": 2200000.0,
   "valorSaldoReservaGarantidora": 0.0,
   "valorTotalPremioFaixaUm": 0.0
 }
