@@ -46,9 +46,9 @@ var CALENDARIO_CAIXA_ = {
     {
       id: 'mega-da-virada-2026',
       modalidade: 'megasena',
-      dataSorteio: '31/12/2026',
-      horario: '20:00',
-      motivo: 'Sorteio especial Mega da Virada; horário oficial 20h.'
+      dataSorteio: '01/01/2027',
+      horario: '11:00',
+      motivo: 'Mega da Virada 2026; cronograma oficial CAIXA de dezembro/2026 confirma sorteio em 01/01/2027 a partir das 11h.'
     }
   ]
 };
