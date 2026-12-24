@@ -170,7 +170,7 @@ function activeCalendarWindow(date) {
 // 1) cron não-recovery nunca roda fora de uma janela real;
 // 2) toda janela real possui cron em cada tick.
 const start = new Date('2026-10-30T03:00:00Z');
-const end = new Date('2027-01-01T03:00:00Z');
+const end = new Date('2027-01-01T19:00:00Z');
 for (let ms = start.getTime(); ms <= end.getTime(); ms += 5 * 60 * 1000) {
   const date = new Date(ms);
   const scheduled = hasRunAt(date);
