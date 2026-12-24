@@ -3,8 +3,8 @@
   "timezone": "America/Sao_Paulo",
   "fonte": "CAIXA",
   "referencia": "https://loterias.caixa.gov.br/",
-  "generatedAt": "2026-12-07T22:11:56.056Z",
-  "verificadoEm": "2026-12-07T22:11:56.056Z",
+  "generatedAt": "2026-12-24T12:37:50.484Z",
+  "verificadoEm": "2026-12-24T12:37:50.484Z",
   "versions": [
     {
       "validFrom": "2026-10-30",
@@ -138,9 +138,9 @@
     {
       "id": "mega-da-virada-2026",
       "modalidade": "megasena",
-      "dataSorteio": "31/12/2026",
-      "horario": "20:00",
-      "motivo": "Sorteio especial Mega da Virada; horário oficial 20h."
+      "dataSorteio": "01/01/2027",
+      "horario": "11:00",
+      "motivo": "Mega da Virada 2026; cronograma oficial CAIXA de dezembro/2026 confirma sorteio em 01/01/2027 a partir das 11h."
     }
   ]
 }

@@ -18,3 +18,10 @@ O snapshot é continuidade, não fonte temporal isolada. Após o horário oficia
 Na janela crítica, o publicador lê `data/calendario-caixa.json` e consulta somente as modalidades que têm sorteio entre 10 minutos antes e 1 hora depois do horário oficial. Exceções do calendário (por exemplo, concursos especiais) substituem a grade semanal. A recuperação das 06h BRT consulta todas as modalidades.
 
 O script mantém retries para a CAIXA e, quando o snapshot de uma modalidade já contém a apuração da data corrente, deixa de consultar essa modalidade até o próximo dia. O workflow só cria commit quando houver dado novo.
+
+## Exceção Mega da Virada 2026
+
+O calendário registra a Mega 3100 em 01/01/2027 às 11h (horário de Brasília),
+conforme o [cronograma oficial da CAIXA de dezembro/2026](https://www.caixa.gov.br/Downloads/caixa-loterias/Cronograma_12_Dezembro_2026.pdf).
+O sorteio não ocorre em 31/12; essa era a data de encerramento das apostas,
+enquanto o sorteio começa às 11h de 01/01. A exceção substitui a janela semanal.
