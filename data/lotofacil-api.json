@@ -1,132 +1,84 @@
 {
   "acumulado": false,
-  "dataApuracao": "23/12/2026",
-  "dataProximoConcurso": "24/12/2026",
+  "dataApuracao": "24/12/2026",
+  "dataProximoConcurso": "27/12/2026",
   "dezenasSorteadasOrdemSorteio": [
-    "14",
-    "21",
-    "03",
     "02",
-    "09",
-    "10",
-    "20",
-    "05",
-    "13",
-    "12",
-    "22",
-    "23",
+    "08",
+    "24",
     "19",
-    "18",
-    "07"
+    "06",
+    "07",
+    "11",
+    "09",
+    "12",
+    "01",
+    "23",
+    "10",
+    "21",
+    "13",
+    "05"
   ],
   "exibirDetalhamentoPorCidade": false,
   "id": null,
   "indicadorConcursoEspecial": 1,
   "listaDezenas": [
+    "01",
     "02",
-    "03",
     "05",
+    "06",
     "07",
+    "08",
     "09",
     "10",
+    "11",
     "12",
     "13",
-    "14",
-    "18",
     "19",
-    "20",
     "21",
-    "22",
-    "23"
+    "23",
+    "24"
   ],
   "listaDezenasSegundoSorteio": null,
   "listaMunicipioUFGanhadores": [
     {
-      "ganhadores": 3,
-      "municipio": "CANAL ELETRONICO",
-      "nomeFatansiaUL": "",
-      "posicao": 1,
-      "serie": "",
-      "uf": "--"
-    },
-    {
       "ganhadores": 1,
-      "municipio": "CUIABA",
+      "municipio": "RIO VERDE",
       "nomeFatansiaUL": "",
       "posicao": 1,
       "serie": "",
-      "uf": "MT"
-    },
-    {
-      "ganhadores": 1,
-      "municipio": "CACHOEIRA DO SUL",
-      "nomeFatansiaUL": "",
-      "posicao": 1,
-      "serie": "",
-      "uf": "RS"
-    },
-    {
-      "ganhadores": 1,
-      "municipio": "BLUMENAU",
-      "nomeFatansiaUL": "",
-      "posicao": 1,
-      "serie": "",
-      "uf": "SC"
-    },
-    {
-      "ganhadores": 1,
-      "municipio": "PIRACICABA",
-      "nomeFatansiaUL": "",
-      "posicao": 1,
-      "serie": "",
-      "uf": "SP"
-    },
-    {
-      "ganhadores": 1,
-      "municipio": "SAO CARLOS",
-      "nomeFatansiaUL": "",
-      "posicao": 1,
-      "serie": "",
-      "uf": "SP"
-    },
-    {
-      "ganhadores": 1,
-      "municipio": "SAO JOSE DO RIO PRETO",
-      "nomeFatansiaUL": "",
-      "posicao": 1,
-      "serie": "",
-      "uf": "SP"
+      "uf": "GO"
     }
   ],
   "listaRateioPremio": [
     {
       "descricaoFaixa": "15 acertos",
       "faixa": 1,
-      "numeroDeGanhadores": 9,
-      "valorPremio": 412926.4
+      "numeroDeGanhadores": 1,
+      "valorPremio": 1283139.21
     },
     {
       "descricaoFaixa": "14 acertos",
       "faixa": 2,
-      "numeroDeGanhadores": 648,
-      "valorPremio": 947.64
+      "numeroDeGanhadores": 136,
+      "valorPremio": 1978.27
     },
     {
       "descricaoFaixa": "13 acertos",
       "faixa": 3,
-      "numeroDeGanhadores": 17905,
+      "numeroDeGanhadores": 4518,
       "valorPremio": 35.0
     },
     {
       "descricaoFaixa": "12 acertos",
       "faixa": 4,
-      "numeroDeGanhadores": 191994,
+      "numeroDeGanhadores": 63053,
       "valorPremio": 14.0
     },
     {
       "descricaoFaixa": "11 acertos",
       "faixa": 5,
-      "numeroDeGanhadores": 951811,
+      "numeroDeGanhadores": 397781,
       "valorPremio": 7.0
     }
   ],
@@ -134,10 +86,10 @@
   "localSorteio": "ESPAÇO DA SORTE",
   "nomeMunicipioUFSorteio": "SÃO PAULO, SP",
   "nomeTimeCoracaoMesSorte": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-  "numero": 3862,
-  "numeroConcursoAnterior": 3861,
+  "numero": 3863,
+  "numeroConcursoAnterior": 3862,
   "numeroConcursoFinal_0_5": 3870,
-  "numeroConcursoProximo": 3863,
+  "numeroConcursoProximo": 3864,
   "numeroJogo": 8,
   "observacao": "",
   "premiacaoContingencia": null,
@@ -145,9 +97,9 @@
   "tipoPublicacao": 3,
   "tituloConcursoEspecial": null,
   "ultimoConcurso": true,
-  "valorArrecadado": 35270847.5,
-  "valorAcumuladoConcurso_0_5": 599409.28,
-  "valorAcumuladoConcursoEspecial": 37965260.51,
+  "valorArrecadado": 16271307.5,
+  "valorAcumuladoConcurso_0_5": 806367.22,
+  "valorAcumuladoConcursoEspecial": 38275697.43,
   "valorAcumuladoProximoConcurso": 0.0,
   "valorEstimadoProximoConcurso": 2000000.0,
   "valorSaldoReservaGarantidora": 0.0,
