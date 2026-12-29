@@ -28,7 +28,7 @@
       "estado": "ATUALIZADO",
       "freshness": "ATUAL",
       "esperadoDataApuracao": "28/12/2026",
-      "sorteioEsperadoEm": null
+      "sorteioEsperadoEm": "2026-12-30T00:00:00.000Z"
     },
     "quina": {
       "dataApuracao": "28/12/2026",
@@ -37,7 +37,7 @@
       "estado": "ATUALIZADO",
       "freshness": "ATUAL",
       "esperadoDataApuracao": "28/12/2026",
-      "sorteioEsperadoEm": null
+      "sorteioEsperadoEm": "2026-12-30T00:00:00.000Z"
     },
     "duplasena": {
       "dataApuracao": "28/12/2026",
@@ -49,5 +49,5 @@
       "sorteioEsperadoEm": null
     }
   },
-  "atualizadoEm": "2026-12-29T00:40:15.257Z"
+  "atualizadoEm": "2026-12-29T09:00:19.494Z"
 }
