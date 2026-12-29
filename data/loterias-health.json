@@ -26,28 +26,28 @@
       "concurso": 3864,
       "dataProximoConcurso": "28/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "ATUAL",
-      "esperadoDataApuracao": "27/12/2026",
-      "sorteioEsperadoEm": null
+      "freshness": "AGUARDANDO_APURACAO",
+      "esperadoDataApuracao": "28/12/2026",
+      "sorteioEsperadoEm": "2026-12-29T00:00:00.000Z"
     },
     "quina": {
       "dataApuracao": "27/12/2026",
       "concurso": 7196,
       "dataProximoConcurso": "28/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "ATUAL",
-      "esperadoDataApuracao": "27/12/2026",
-      "sorteioEsperadoEm": null
+      "freshness": "AGUARDANDO_APURACAO",
+      "esperadoDataApuracao": "28/12/2026",
+      "sorteioEsperadoEm": "2026-12-29T00:00:00.000Z"
     },
     "duplasena": {
       "dataApuracao": "23/12/2026",
       "concurso": 3048,
       "dataProximoConcurso": "28/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "ATUAL",
-      "esperadoDataApuracao": "23/12/2026",
-      "sorteioEsperadoEm": null
+      "freshness": "AGUARDANDO_APURACAO",
+      "esperadoDataApuracao": "28/12/2026",
+      "sorteioEsperadoEm": "2026-12-29T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-27T14:35:13.453Z"
+  "atualizadoEm": "2026-12-29T00:00:18.043Z"
 }
