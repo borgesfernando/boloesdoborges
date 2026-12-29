@@ -22,32 +22,32 @@
       "sorteioEsperadoEm": null
     },
     "lotofacil": {
-      "dataApuracao": "27/12/2026",
-      "concurso": 3864,
-      "dataProximoConcurso": "28/12/2026",
+      "dataApuracao": "28/12/2026",
+      "concurso": 3865,
+      "dataProximoConcurso": "29/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "28/12/2026",
-      "sorteioEsperadoEm": "2026-12-29T00:00:00.000Z"
+      "sorteioEsperadoEm": null
     },
     "quina": {
-      "dataApuracao": "27/12/2026",
-      "concurso": 7196,
-      "dataProximoConcurso": "28/12/2026",
+      "dataApuracao": "28/12/2026",
+      "concurso": 7197,
+      "dataProximoConcurso": "29/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "28/12/2026",
-      "sorteioEsperadoEm": "2026-12-29T00:00:00.000Z"
+      "sorteioEsperadoEm": null
     },
     "duplasena": {
-      "dataApuracao": "23/12/2026",
-      "concurso": 3048,
-      "dataProximoConcurso": "28/12/2026",
+      "dataApuracao": "28/12/2026",
+      "concurso": 3049,
+      "dataProximoConcurso": "30/12/2026",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "28/12/2026",
-      "sorteioEsperadoEm": "2026-12-29T00:00:00.000Z"
+      "sorteioEsperadoEm": null
     }
   },
-  "atualizadoEm": "2026-12-29T00:00:18.043Z"
+  "atualizadoEm": "2026-12-29T00:40:15.257Z"
 }
