@@ -29,13 +29,13 @@
       "payloadFingerprint": "27e653051de56e45438d4cae2db12b4faff29bed1aacd31dd40f65648d10b5e3"
     },
     "lf-mensal": {
-      "correlationId": "878d9c01-bc3c-4b3f-91b6-31bfb01d2b9f",
-      "lastRevision": 7,
-      "lastEventType": "FECHAR",
-      "lastEventKey": "lf-mensal:878d9c01-bc3c-4b3f-91b6-31bfb01d2b9f:FECHAR:7",
-      "identityFingerprint": "e13147af45afd98db7d44c00420f053c223ed520b7894d802c8207e7e4b40ff8",
-      "factsFingerprint": "acd8598b38f1875110f8b39226247219f5c498d57f63b24b7a5e93b3c31bb4fe",
-      "payloadFingerprint": "2cedde5ea9b783ac23b9ef43ff6547c72ed13ad4d75a388f92daca9938a2e354"
+      "correlationId": "38cd0c17-b398-4eb4-a727-e948e516e6b4",
+      "lastRevision": 8,
+      "lastEventType": "ABRIR",
+      "lastEventKey": "lf-mensal:38cd0c17-b398-4eb4-a727-e948e516e6b4:ABRIR:8",
+      "identityFingerprint": "64aa57931a5980993e16810dbd908c37810d1e9e76f519212b897ae531be7aa8",
+      "factsFingerprint": "1b4a73fedd30c43dcc97b9e52efe97fb3b17fa43cba6cdb3cdac8c44f71f8e7f",
+      "payloadFingerprint": "5b7b526b682dc6cc048cd942f8ced404851ccac7bd3c9a03679619eca37811ed"
     },
     "ds-mensal": {
       "correlationId": "8c493f1d-3d8e-4f27-a72d-d06e862a7e0f",
