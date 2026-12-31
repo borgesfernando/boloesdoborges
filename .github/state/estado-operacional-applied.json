@@ -45,6 +45,15 @@
       "identityFingerprint": "3b763dc2db9a529fb7943b771260cf2872157a07377582d51d0ce904875e2d61",
       "factsFingerprint": "46bc5236e4d23605d5f1cf5ed26d4ef3a090087355b868179e08c77fd183f59e",
       "payloadFingerprint": "7fe9c96d4617fd7f27b9ba51e1b80f71f2f6cf68bffe3b56325cf6cb51eea0b0"
+    },
+    "quina-mensal": {
+      "correlationId": "327b349a-e46d-42bb-919f-d2219d2888e1",
+      "lastRevision": 1,
+      "lastEventType": "ABRIR",
+      "lastEventKey": "quina-mensal:327b349a-e46d-42bb-919f-d2219d2888e1:ABRIR:1",
+      "identityFingerprint": "b3497b60a13bb8a48a92aa14e03e4845b1326fae6911a7a6e1369400001a1e60",
+      "factsFingerprint": "c921e72d7727810a87b7e6f2d8dc024e7d88cb0fa1295ffcd4401a232eafe996",
+      "payloadFingerprint": "1be69f9ee0266be7d2fe037df2c8268aa519c678cbcb62bc4f9ec6b084df81f7"
     }
   }
 }

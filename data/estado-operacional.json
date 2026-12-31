@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T10:09:40.310Z",
+  "generatedAt": "2026-12-31T01:06:16.361Z",
   "timezone": "America/Sao_Paulo",
   "projetos": {
     "lf-mensal": {
@@ -30,21 +30,23 @@
       "slug": "quina-mensal",
       "nome": "Quina Mensal",
       "tipo": "MENSAL",
-      "estado": "FECHADA",
-      "ativo": false,
-      "fase": "ENCERRADA",
-      "concurso": "",
-      "abreEm": "",
-      "fechaEm": "",
+      "estado": "ABERTA",
+      "ativo": true,
+      "fase": "INSCRICOES",
+      "concurso": "7200",
+      "abreEm": "2026-12-31T01:05:41.370Z",
+      "fechaEm": "2026-12-31T15:00:00.000Z",
       "timezone": "America/Sao_Paulo",
       "janelaComunidade": {
-        "abreEm": "",
-        "fechaEm": "",
+        "abreEm": "2026-12-31T01:05:41.370Z",
+        "fechaEm": "2026-12-31T15:00:00.000Z",
         "timezone": "America/Sao_Paulo"
       },
-      "contexto": {},
-      "atualizadoEm": "2026-09-01T15:01:14.424Z",
-      "correlationId": "",
+      "contexto": {
+        "concurso": "7200"
+      },
+      "atualizadoEm": "2026-12-31T01:05:42.365Z",
+      "correlationId": "327b349a-e46d-42bb-919f-d2219d2888e1",
       "fonteEstado": "Apps_Scripts"
     },
     "ds-mensal": {
