@@ -13,13 +13,13 @@
       "sorteioEsperadoEm": null
     },
     "maismilionaria": {
-      "dataApuracao": "27/12/2026",
-      "concurso": 419,
-      "dataProximoConcurso": "30/12/2026",
+      "dataApuracao": "30/12/2026",
+      "concurso": 420,
+      "dataProximoConcurso": "06/01/2027",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "30/12/2026",
-      "sorteioEsperadoEm": "2026-12-31T00:00:00.000Z"
+      "sorteioEsperadoEm": null
     },
     "lotofacil": {
       "dataApuracao": "30/12/2026",
@@ -49,5 +49,5 @@
       "sorteioEsperadoEm": "2026-12-31T00:00:00.000Z"
     }
   },
-  "atualizadoEm": "2026-12-31T01:00:14.238Z"
+  "atualizadoEm": "2026-12-31T01:10:15.274Z"
 }
