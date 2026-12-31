@@ -48,12 +48,12 @@
     },
     "quina-mensal": {
       "correlationId": "327b349a-e46d-42bb-919f-d2219d2888e1",
-      "lastRevision": 1,
-      "lastEventType": "ABRIR",
-      "lastEventKey": "quina-mensal:327b349a-e46d-42bb-919f-d2219d2888e1:ABRIR:1",
+      "lastRevision": 2,
+      "lastEventType": "FECHAR",
+      "lastEventKey": "quina-mensal:327b349a-e46d-42bb-919f-d2219d2888e1:FECHAR:2",
       "identityFingerprint": "b3497b60a13bb8a48a92aa14e03e4845b1326fae6911a7a6e1369400001a1e60",
-      "factsFingerprint": "c921e72d7727810a87b7e6f2d8dc024e7d88cb0fa1295ffcd4401a232eafe996",
-      "payloadFingerprint": "1be69f9ee0266be7d2fe037df2c8268aa519c678cbcb62bc4f9ec6b084df81f7"
+      "factsFingerprint": "1d5ea4f540ccaef2772a4c02e631b0903090bfdfd75e1e8acd0ede0dc0efdebb",
+      "payloadFingerprint": "7e0d9621218869e37d65595557d85f36ea1f8341b56b44499bb4985ce8eef9bf"
     }
   }
 }
