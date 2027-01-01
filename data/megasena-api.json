@@ -1,65 +1,113 @@
 {
   "acumulado": false,
-  "dataApuracao": "15/12/2026",
-  "dataProximoConcurso": "01/01/2027",
+  "dataApuracao": "01/01/2027",
+  "dataProximoConcurso": "05/01/2027",
   "dezenasSorteadasOrdemSorteio": [
-    "28",
-    "33",
-    "43",
-    "57",
-    "51",
-    "30"
+    "49",
+    "35",
+    "54",
+    "59",
+    "15",
+    "05"
   ],
   "exibirDetalhamentoPorCidade": false,
   "id": null,
-  "indicadorConcursoEspecial": 1,
+  "indicadorConcursoEspecial": 2,
   "listaDezenas": [
-    "28",
-    "30",
-    "33",
-    "43",
-    "51",
-    "57"
+    "05",
+    "15",
+    "35",
+    "49",
+    "54",
+    "59"
   ],
   "listaDezenasSegundoSorteio": null,
   "listaMunicipioUFGanhadores": [
     {
       "ganhadores": 1,
-      "municipio": "CAMPO GRANDE",
+      "municipio": "MACEIO",
       "nomeFatansiaUL": "",
       "posicao": 1,
       "serie": "",
-      "uf": "MS"
+      "uf": "AL"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "FORTALEZA",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "CE"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "COLINAS",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "MA"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "NOVA LIMA",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "MG"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "SAO JOAO DE MERITI",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "RJ"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "BIGUACU",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "SC"
+    },
+    {
+      "ganhadores": 1,
+      "municipio": "SAO BERNARDO DO CAMPO",
+      "nomeFatansiaUL": "",
+      "posicao": 1,
+      "serie": "",
+      "uf": "SP"
     }
   ],
   "listaRateioPremio": [
     {
       "descricaoFaixa": "6 acertos",
       "faixa": 1,
-      "numeroDeGanhadores": 1,
-      "valorPremio": 15317036.35
+      "numeroDeGanhadores": 7,
+      "valorPremio": 129299651.0
     },
     {
       "descricaoFaixa": "5 acertos",
       "faixa": 2,
-      "numeroDeGanhadores": 18,
-      "valorPremio": 58231.21
+      "numeroDeGanhadores": 1927,
+      "valorPremio": 20358.9
     },
     {
       "descricaoFaixa": "4 acertos",
       "faixa": 3,
-      "numeroDeGanhadores": 1883,
-      "valorPremio": 795.2
+      "numeroDeGanhadores": 137101,
+      "valorPremio": 408.78
     }
   ],
   "listaResultadoEquipeEsportiva": null,
   "localSorteio": "ESPAÇO DA SORTE",
   "nomeMunicipioUFSorteio": "SÃO PAULO, SP",
   "nomeTimeCoracaoMesSorte": "\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-  "numero": 3099,
-  "numeroConcursoAnterior": 3098,
-  "numeroConcursoFinal_0_5": 3100,
-  "numeroConcursoProximo": 3100,
+  "numero": 3100,
+  "numeroConcursoAnterior": 3099,
+  "numeroConcursoFinal_0_5": 3105,
+  "numeroConcursoProximo": 3101,
   "numeroJogo": 2,
   "observacao": "",
   "premiacaoContingencia": null,
@@ -67,11 +115,11 @@
   "tipoPublicacao": 3,
   "tituloConcursoEspecial": null,
   "ultimoConcurso": true,
-  "valorArrecadado": 35925480.0,
-  "valorAcumuladoConcurso_0_5": 198928671.22,
-  "valorAcumuladoConcursoEspecial": 198928671.22,
-  "valorAcumuladoProximoConcurso": 198928671.22,
-  "valorEstimadoProximoConcurso": 1000000000.0,
+  "valorArrecadado": 2559723666.0,
+  "valorAcumuladoConcurso_0_5": 0.0,
+  "valorAcumuladoConcursoEspecial": 0.0,
+  "valorAcumuladoProximoConcurso": 0.0,
+  "valorEstimadoProximoConcurso": 3500000.0,
   "valorSaldoReservaGarantidora": 0.0,
   "valorTotalPremioFaixaUm": 0.0
 }

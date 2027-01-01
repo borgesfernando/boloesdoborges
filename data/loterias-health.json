@@ -4,13 +4,13 @@
   "fonte": "CAIXA",
   "modalidades": {
     "megasena": {
-      "dataApuracao": "15/12/2026",
-      "concurso": 3099,
-      "dataProximoConcurso": "01/01/2027",
+      "dataApuracao": "01/01/2027",
+      "concurso": 3100,
+      "dataProximoConcurso": "05/01/2027",
       "estado": "ATUALIZADO",
-      "freshness": "AGUARDANDO_APURACAO",
+      "freshness": "ATUAL",
       "esperadoDataApuracao": "01/01/2027",
-      "sorteioEsperadoEm": "2027-01-01T14:00:00.000Z"
+      "sorteioEsperadoEm": null
     },
     "maismilionaria": {
       "dataApuracao": "30/12/2026",
@@ -49,5 +49,5 @@
       "sorteioEsperadoEm": null
     }
   },
-  "atualizadoEm": "2027-01-01T14:00:16.686Z"
+  "atualizadoEm": "2027-01-01T15:00:16.112Z"
 }
