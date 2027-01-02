@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated_at": "2026-09-24T23:58:49.208Z",
-  "page_count": 45,
+  "generated_at": "2027-01-02T14:10:40.967Z",
+  "page_count": 46,
   "sites": [
     {
       "id": "public",
@@ -238,6 +238,13 @@
           "path": "/privacidade",
           "type": "page",
           "description": "Política de Privacidade da Comunidade Bolões do Borges conforme a LGPD (Lei 13.709/2018): dados coletados, bases legais, segurança, retenção, mensuração de publicidade e direitos do titular."
+        },
+        {
+          "title": "Projetos especiais 2027 · Bolões do Borges",
+          "url": "https://site.boloesdoborges.shop/projetos-especiais/2027",
+          "path": "/projetos-especiais/2027",
+          "type": "page",
+          "description": "Calendário anual dos projetos especiais da comunidade."
         },
         {
           "title": "Mega-Sena Acumulada · Bolões do Borges",
